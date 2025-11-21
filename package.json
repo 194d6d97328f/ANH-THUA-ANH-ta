@@ -1,0 +1,7 @@
+{
+  "name": "vercel-proxy-render",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node api/proxy.js"
+  }
+}
